@@ -10,11 +10,12 @@ import {
 
 type ModalContextType = {
   setIsShow: Dispatch<SetStateAction<boolean>>;
-  setContent?: Dispatch<SetStateAction<ReactElement | null>>;
+  setContent: Dispatch<SetStateAction<ReactElement | null>>;
 };
 
 const ModalContext = createContext<ModalContextType>({
   setIsShow: (() => {}) as Dispatch<SetStateAction<boolean>>,
+  setContent: (() => {}) as Dispatch<SetStateAction<ReactElement | null>>,
 });
 // eslint-disable-next-line react-refresh/only-export-components
 export const useModalContext = () => {
